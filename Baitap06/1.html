@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8"/>
+        <meta name="author" content="Lê Thành Nhân"/>
+        <title>
+            TABLE
+        </title>
+    </head>
+    <body>
+        <h1 style="color: blue;">Bảng</h1>
+        <hr/>
+        <div>
+            Thẻ &lt;table&gt; : <b>Tạo thẻ table</b>
+            <ul>
+                <li>Thẻ &lt;tr&gt; (table row) : <b>Tạo hàng (dòng) trong bảng</b><br/></li>
+                <ul>
+                    <li>Thẻ &lt;th&gt; (table heading) : <b>Tạo tiêu đề trong bảng</b><br/></li>
+                    <ul><li>Thẻ &lt;th&gt; (table heading) : <b>Tạo tiêu đề trong bảng</b><br/></li></ul>
+                </ul>
+                Thẻ &lt;td&gt; (table data) : <b>Tạo ô trong bảng (nội dung)</b><br/>
+                <ul>
+                    <li>Thuộc tính scope : <b>Chỉ định phạm vi của một ô bảng</b><br/></li>
+                    <ul>
+                        <li>Thẻ &lt;td colspan="..."&gt; (spanding columns) : <b>Kéo dài các cột</b></li>
+                        <li>Thẻ &lt;td rowspan="..."&gt; (spanding rows) : <b>Kéo dài các dòng</b></li>
+                    </ul>
+                </ul>
+            </ul>
+
+            <p>Ví dụ:</p>
+            <table id="table_border" accesskey="data" border="2" cellpadding="10" cellspacing="5" style="width: 80%;">
+                <thead>
+                <tr>
+                    <th id="bg_color" scope="col" bgcolor="cccccc">Tiết</th>
+                    <th scope="col">Thứ 2</th>
+                    <th scope="col">Thứ 3</th>
+                    <th scope="col">Thứ 4</th>
+                    <th scope="col">Thứ 5</th>
+                    <th scope="col">Thứ 6</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <th scope="row">1</th>
+                    <td>Quản lý dự án công nghệ thông tin
+                        <li>E1-09.12</li></td>
+                    <td>Kinh tế chính trị Mác - Lênin
+                        <li>E1-11.07</li></td>
+                    <td rowspan="2">Pháp luật đại cương
+                        <li>E1-11.07</li></td>
+                    <td>Lập trình trên thiết bị di động
+                        <li>E1-08.16</li></td>
+                    <td>Quản trị học
+                        <li>E1-11.07</li></td>
+                </tr>
+                <tr>
+                    <th scope="row">2</th>
+                    <td colspan="2">Quản lý dự án công nghệ thông tin
+                        <li>E1-09.12</li></td>
+                    <td>Pháp luật đại cương
+                        <li>E1-11.07</li></td>
+                    <td>Lập trình trên thiết bị di động
+                        <li>E1-08.16</li></td>
+                </tr>
+                </tbody>
+                <tfoot>
+                <tr>
+                    <td colspan="6" style="text-align: center;">Thời khóa biểu học kỳ 1 năm học 2023-2024</td>
+                </tfoot>
+            </table>
+        </div>
+        <div>
+            <h2>Thuộc tính của thẻ &lt;table&gt;:</h2>
+            <p>Thuộc tính &lt;<a href="#table_border">table border</a>=""&gt; : <b>Chỉnh độ dày đường viền</b></p>
+            <p>Thuộc tính &lt;table cellpadding=""&gt; : <b>Chỉnh khoảng cách giữa nội dung và viền ô</b></p>
+            <p>Thuộc tính &lt;table cellspacing=""&gt; : <b>Chỉnh khoảng cách giữa các ô</b></p>
+            <p>Thuộc tính &lt;table width=""&gt; : <b>Chỉnh độ rộng bảng</b></p>
+            <p>Thuộc tính &lt;<a href="#bg_color">th bgcolor</a>=""&gt; : <b>Chỉnh màu nền cho tiêu đề</b></p>
+        </div>
+    </body>
+</html>

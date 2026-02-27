@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="author" content="Lê Thành Nhân">
+        <title>Form Control</title>
+    </head>
+    <body>
+        <form action="#" method="get">
+            <p>
+                <input type="hidden" name="FormSelect" value="12345"/>
+            </p>
+            <p> Username: <input type="text" name="username" size="15" maxlength="30"/>
+                Password: <input type="password" name="password" size="15" maxlength="30"/>
+            </p>
+            <p>
+                Your Name: <input type="text" name="Your Name" size="15" maxlength="30"/>
+                Age: <input type="number" name="age" min="1" max="120"/>
+            </p>
+            <p>
+                Email: <input type="email" name="email" size="15" maxlength="30"/>
+            </p>
+            <p>
+                <fieldset>
+                    <legend>
+                        Sellect Game
+                    </legend>
+                        <input type="checkbox" name="game1" id="Hockey" checked/>
+                            <label for ="Hockey">Hockey</label><br/>
+                        <input type="checkbox" name="game2" id="Football"/>
+                            <label for ="Football">Football</label><br/>
+                        <input type="checkbox" name="game3" id="Badminton"/>
+                            <label for ="Badminton">Badminton</label><br/>
+                        <input type="checkbox" name="game4" id="Cricket"/>
+                            <label for ="Cricket">Cricket</label><br/>
+                        <input type="checkbox" name="game5" id="Volleyball"/>
+                            <label for ="Volleyball">Volleyball</label><br/>
+                </fieldset>
+            </p>
+            <input type="submit" value="Submit"/>
+        </form>
+    </body>
+</html>

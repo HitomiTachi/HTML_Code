@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="author" content="Lê Thành Nhân">
+        <title>Form Validation</title>
+    </head>
+    <body>
+        <h1>
+            Form Validation
+        </h1>
+        <form action="contact.html" method="post">
+            <table border="2">
+                <tr style="background-color: yellow;">
+                    <th><h1>COTACT US</h1></th>
+                </tr>
+                <tr>
+                    <td>
+                        Name: <input type="text" name="full_name" maxlength="50" minlength="10" placeholder="Enter Name" style="margin-left: auto;">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Email: <input type="email" name="email" placeholder="Enter Email"style="margin-left: auto;">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Phone: <input type="tel" name="SDT" placeholder="Enter Your Phone" style="margin-left: auto;"required/>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Age: <input type="number" name="Age" min="1" max="100" step="1" placeholder="Age"style="margin-left: auto;" required/>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Message: <br/>
+                        <textarea name="message" rows="5" cols="30" placeholder="Type your mess"style="margin-left: auto;"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <input type="submit" value="Send">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </body>
+</html>
